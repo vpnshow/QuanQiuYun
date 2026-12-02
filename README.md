@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂全球云(QuanQiuYun)**
 >
-> [访问官网](https://eoht.net/serve/airport/quanqiuyun) · [查看套餐价格](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/quanqiuyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付 ¥20、120GB/月；轻量版 ¥99/年、59GB/月，年付需一次支付全年费用。
 > - **使用方式**：Shadowsocks 通用订阅，支持多设备；另有一次性总流量包，用完为止。
