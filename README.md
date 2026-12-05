@@ -1,6 +1,6 @@
 <a id="quanqiuyun-vpn-review"></a>
 
-# 全球云(QuanQiuYun)VPN官网入口｜新人优惠码｜套餐价格与测速图
+# 全球云机场（QuanQiuYun）VPN评测：官网入口、轻量年包与新人优惠
 
 ![全球云(QuanQiuYun)](https://i.eoht.net/airport/quanqiuyun_logo.webp)
 
@@ -13,7 +13,7 @@
 >
 > - **入门方案**：月付 ¥20、120GB/月；轻量版 ¥99/年、59GB/月，年付需一次支付全年费用。
 > - **使用方式**：Shadowsocks 通用订阅，支持多设备；另有一次性总流量包，用完为止。
-> - **新人优惠**：`qq88` 享 8 折，适用套餐及其他条件以结算页为准。
+> - **新人优惠**：`qq88` 享 8 折，新人选适用的年付套餐可在年付标价上再打 8 折。
 >
 
 全球云（QuanQiuYun）主打**专线出口与 BGP 智能路由优化**，采用 **Shadowsocks 协议**，支持通用订阅。入门方案从 **¥20/月、120GB/月**起；轻量版为 **¥99/年、59GB/月**，折合 **¥8.25/月**。另有 **100GB、400GB、800GB** 一次性不限时流量包，以及独享私人专线节点。
@@ -37,7 +37,7 @@
 - **节点地区**：服务商称有 70 多个节点，覆盖香港、日本、新加坡、美国、英国、德国、法国、韩国、马来西亚、泰国、越南、菲律宾、土耳其等地区，实际可用节点以面板为准。
 - **流媒体与 AI**：服务商称支持 Netflix、Disney+、TikTok、ChatGPT、Claude 等平台；具体可用地区与功能以节点标注及当前检测结果为准。
 - **倍率与设备**：常规 BGP 方案标注节点统一 **1 倍率**、不限速，支持多设备使用；入门与高端方案明确标注不限设备数量，其他套餐按各自规则使用。
-- **通用订阅**：支持将订阅导入兼容 Shadowsocks 及相应订阅格式的客户端，可在 Windows、macOS、iOS、Android 和路由器等平台使用。
+- **通用订阅**：支持导入兼容 Shadowsocks 和相应订阅格式的客户端，可在 Windows、macOS、iOS、Android 和路由器上使用。拿到地址后，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - **客服与维护**：提供工单与在线客服，服务商介绍由海外团队维护节点网络；独享节点另有专人技术维护。
 
 <a id="quanqiuyun-vpn-plans"></a>
@@ -47,7 +47,7 @@
 > [!TIP]
 > **新人优惠与价格说明**
 >
-> - **新人 8 折优惠码**：`qq88`，适用套餐及其他条件以结算页为准。
+> - **新人 8 折优惠码**：`qq88`。新人可在适用套餐的年付标价上再享 8 折。
 > - 下表为**套餐标价**，月付、季付、半年付与年付均为对应周期的总额；周期套餐流量为每月额度，最终实付金额以结算页为准。
 > - 轻量版需一次支付 ¥99，折合 ¥8.25/月不代表可以按此价格单月购买。
 >
@@ -130,7 +130,7 @@
 
 ### 支持通用订阅和哪些客户端？
 
-全球云支持 **Shadowsocks 与通用订阅**。可选择兼容该协议及面板订阅格式的客户端，安装与导入可参考[客户端教程汇总](https://eoht.net/serve/antiwall/summary)、[Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)和 [v2rayN](https://eoht.net/serve/antiwall/v2rayn)。
+全球云支持 **Shadowsocks 与通用订阅**。可选择兼容该协议及面板订阅格式的客户端，安装与导入可参考[Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)和 [v2rayN](https://eoht.net/serve/antiwall/v2rayn)。
 
 继续比较可查看[机场卡片汇总](https://github.com/vpnshow/airport-cards)、[机场优惠码汇总](https://github.com/vpnshow/airport-coupons)与[线路选择指南](https://eoht.net/serve/routes/selection)。
 
