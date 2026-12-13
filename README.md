@@ -12,8 +12,8 @@
 > <a href="https://eoht.net/serve/airport/quanqiuyun" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-vpn-plans) · [查看测速图](https://eoht.net/serve/airport/quanqiuyun#quanqiuyun-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付 ¥20、120GB/月；轻量版 ¥99/年、59GB/月，年付需一次支付全年费用。
-> - **使用方式**：Shadowsocks 通用订阅，支持多设备；另有一次性总流量包，用完为止。
 > - **新人优惠**：`qq88` 享 8 折，新人选适用的年付套餐可在年付标价上再打 8 折。
+> - **使用方式**：Shadowsocks 通用订阅，支持多设备；另有一次性总流量包，用完为止。
 >
 
 全球云（QuanQiuYun）主打**专线出口与 BGP 智能路由优化**，采用 **Shadowsocks 协议**，支持通用订阅。入门方案从 **¥20/月、120GB/月**起；轻量版为 **¥99/年、59GB/月**，折合 **¥8.25/月**。另有 **100GB、400GB、800GB** 一次性不限时流量包，以及独享私人专线节点。
